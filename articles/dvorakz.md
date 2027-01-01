@@ -52,7 +52,7 @@ https://zenn.dev/link/comments/ba420688798b3f
 
 代表的な機能を紹介。詳細な説明は [ドキュメント](https://github.com/zakuro9715/DvorakZ/blob/main/docs/config.md)を参照。
 
-`dvk` 形式で記述するが、同じ設定は toml でも記述できる。
+`dvk` 形式で記述するが、同じ設定は toml でも記述できる。`dvk` の仕様は[リファレンス](https://github.com/zakuro9715/DvorakZ/blob/main/docs/dvk-reference.md)を参照。
 
 ### 省略
 
