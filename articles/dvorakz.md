@@ -83,7 +83,7 @@ src {
 dvorak {
   def {
     _ _ _ _ _ _ _ _ _ _ _ [ ] _
-    _ ' {,} . p y f g c r l / = _
+    _ ' , . p y f g c r l / = _
     _ a o e u i d h t n s - _
     _ ; q j k x b m w v z _
     _ _ _ _ _ _ _
@@ -137,13 +137,13 @@ default {}
 abc {
   def { a b c }
   remaps {
-    C-1: layer-switch abc
+    C-1: layer-switch xyz
   }
 }
 xyz {
   def { x y z }
   remaps {
-    C-1: layer-switch xyz
+    C-1: layer-switch abc
   }
 }
 ```
@@ -159,14 +159,14 @@ Multi は複数のアクションを順番に実行する。dvk においては�
 ```
 global {
   actions {
-    ab: a b
-    cd: c d
-    abcd: @ab @cd
+    ab: (a, b)
+    cd: (c, d)
+    abcd: (@ab, @cd)
   }
 }
 ```
 
-`layer-toggle` と passthrough(`_`) を組み合わせて、キーを押している間だけ特定のレイヤーに切り替えたりできる
+`layer-toggle` と passthrough(`_`) を組み合わせると、元のキー（この例では `ctrl`）の動作を維持したまま、押している間だけ特定のレイヤーに切り替えられる。
 
 ```
 default: abc
@@ -177,7 +177,7 @@ abc {
     ctrl: @xyz-while-held
   }
   actions {
-    xyz-while-held: (layer-toggle layer2, _)
+    xyz-while-held: (layer-toggle xyz, _)
   }
 }
 xyz {
