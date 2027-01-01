@@ -33,6 +33,10 @@ https://github.com/zakuro9715/DvorakZ
 - 現在のところ Windows のみ
 - macOS や Linux は実機がなく未対応（PR 歓迎）
 
+### インストール
+
+[リリースページ](https://github.com/zakuro9715/DvorakZ/releases/) からバイナリの入った zip をダウンロード。
+
 ## 自作を決めるまで
 
 ### きっかけ
