@@ -60,3 +60,32 @@ https://zenn.dev/link/comments/ba420688798b3f
 
 この2つは同じ設定ができる。Globalでの処理を行った後、レイヤーが処理される。
 
+### def
+
+`src` でソースを定義し、`def` で対応するリマップを定義する
+
+```
+default: dvorak
+
+src {
+  grv 1 2 3 4 5 6 7 8 9 0 - = bspc
+  tab q w e r t y u i o p [ ] \
+  caps a s d f g h j k l ; ' ret
+  lsft z x c v b n m , . / rsft
+  lctl lmet lalt spc ralt rmet rctl
+}
+
+dvorak {
+  def {
+    _ _ _ _ _ _ _ _ _ _ _ [ ] _
+    _ ' {,} . p y f g c r l / = _
+    _ a o e u i d h t n s - _
+    _ ; q j k x b m w v z _
+    _ _ _ _ _ _ _
+  }
+}
+```
+
+default で起動時のレイアウトを指定する。なお、このようにレイヤーが1つしかない場合、default は省略可能。
+
+よく考えるとわかるが、1つしかレイヤーがない場合は Global で足りる。名前をつけたいかという好みの問題。
