@@ -142,3 +142,7 @@ xyz {
   }
 }
 ```
+
+#### layer-switch / layer-toggle
+
+Layer の切り替えは、`layer-switch` で行う。`layer-toggle` は、押している間だけ切り替える。
