@@ -1,12 +1,14 @@
 ---
-title: 機能豊富で直感的なキーボードリマッパー DvorakZ
+title: 機能豊富で直感的に設定できるキーボードリマッパー DvorakZ を作った
+type: tech
+emoji: ⌨️
+topics: ["go", "keyboard"]
+published: false
 ---
 
-## 概要
-
-機能豊富で直感的なキーボードリマッパー DvorakZ を作った。
-
 https://github.com/zakuro9715/DvorakZ
+
+実装は Go 言語。
 
 ### アピールポイント
 
