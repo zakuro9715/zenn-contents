@@ -56,7 +56,9 @@ https://zenn.dev/link/comments/ba420688798b3f
 
 代表的な機能を紹介。詳細な説明は [ドキュメント](https://zakuro9715.github.io/DvorakZ/dev/docs/config.html) を参照。
 
-`dvk` 形式で記述するが、同じ設定は TOML でも記述できる。`dvk` の仕様は [リファレンス](https://zakuro9715.github.io/DvorakZ/dev/docs/dvk-reference.html) を参照。
+TOML または `dvk` 形式で記述する。[リファレンス](https://zakuro9715.github.io/DvorakZ/dev/docs/dvk-reference.html) を参照。
+
+推奨は `dvk` 形式。独自形式だが難しくはないはず。TOML はやや無理のある書き方を強いる面がある。
 
 ### 省略
 
@@ -114,6 +116,11 @@ main {
   }
 }
 ```
+
+### キー名
+
+たいていのキー名は使用できる（[完全なリスト](https://github.com/zakuro9715/DvorakZ/blob/main/keys/key_names.go)）。
+
 
 ### Actions
 
