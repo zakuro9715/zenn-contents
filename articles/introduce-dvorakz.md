@@ -3,7 +3,7 @@ title: 機能豊富で直感的に設定できるキーボードリマッパー 
 type: tech
 emoji: ⌨️
 topics: ["go", "keyboard"]
-published: false
+published: true
 ---
 
 https://github.com/zakuro9715/DvorakZ
