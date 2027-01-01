@@ -27,7 +27,7 @@ https://github.com/zakuro9715/DvorakZ
 ### 動作環境
 
 - 現在のところ Windows のみ
-- macOS も Linux もサポートしたいが、手元に環境がないため現在は未サポート(PR歓迎)
+- macOS も Linux は実機がなく未対応(PR歓迎)
 
 ## 試してみる
 
