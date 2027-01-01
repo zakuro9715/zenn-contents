@@ -12,18 +12,18 @@ title: 機能豊富で直感的なキーボードリマッパー DvorakZ
 - キーボードリマッパーとして十分な便利機能。
     - 単純リマップ
     - レイヤー機能
-    - 修飾キー付きのでのリマップ
+    - 修飾キー付きでのリマップ
     - タスクトレイ
 - 直感的で書きやすい設定ファイル
     - C-a などのキーコンビネーションも書ける
-    - toml と独自形式 (`.dvk`)
+    - TOML と独自形式 (`.dvk`)
 - シミュレーター
     - GUI / TUI / Web でシミュレーターを提供
 
 ### 動作環境
 
 - 現在のところ Windows のみ
-- Mac も Linuxもサポートしたいが、手元に環境がないため現在は未サポート(PR歓迎)
+- macOS も Linux もサポートしたいが、手元に環境がないため現在は未サポート(PR歓迎)
 
 ## 試してみる
 
@@ -44,15 +44,15 @@ DvorakJ というソフトウェアがあり、長年使用していたが、公
 https://zenn.dev/link/comments/ba420688798b3f
 
 
-[kanata](https://github.com/jtroo/kanata) と [KMonad](https://github.com/kmonad/kmonad) を検討したが、どちらもうまく動作しなかった。
+[Kanata](https://github.com/jtroo/kanata) と [KMonad](https://github.com/kmonad/kmonad) を検討したが、どちらもうまく動作しなかった。
 
-また、昨日は豊富であるものの、設定ファイルがわかりづらい。設計思想はわかるが、もっと直感的に書きたい。
+また、機能は豊富であるものの、設定ファイルがわかりづらい。設計思想はわかるが、もっと直感的に書きたい。
 
 ## 機能
 
-代表的な機能を紹介。詳細な説明は [ドキュメント](https://github.com/zakuro9715/DvorakZ/blob/main/docs/config.md)を参照。
+代表的な機能を紹介。詳細な説明は [ドキュメント](https://github.com/zakuro9715/DvorakZ/blob/main/docs/config.md) を参照。
 
-`dvk` 形式で記述するが、同じ設定は toml でも記述できる。`dvk` の仕様は[リファレンス](https://github.com/zakuro9715/DvorakZ/blob/main/docs/dvk-reference.md)を参照。
+`dvk` 形式で記述するが、同じ設定は TOML でも記述できる。`dvk` の仕様は [リファレンス](https://github.com/zakuro9715/DvorakZ/blob/main/docs/dvk-reference.md) を参照。
 
 ### 省略
 
@@ -60,7 +60,7 @@ https://zenn.dev/link/comments/ba420688798b3f
 
 ### Global and Layer
 
-リマップ設定は二段階に分かれており、Global でレイヤー非依存の設定を、 Layer ではそのレイヤーの設定を行う。
+リマップ設定は二段階に分かれており、Global でレイヤー非依存の設定を、レイヤーではそのレイヤーの設定を行う。
 
 この2つは同じ設定ができる。Globalでの処理を行った後、レイヤーが処理される。
 
@@ -90,7 +90,7 @@ dvorak {
 }
 ```
 
-default で起動時のレイアウトを指定する。なお、このようにレイヤーが1つしかない場合、default は省略可能。
+`default` で起動時のレイアウトを指定する。なお、このようにレイヤーが1つしかない場合、`default` は省略可能。
 
 よく考えるとわかるが、1つしかレイヤーがない場合は Global で足りる。名前をつけたいかという好みの問題。
 
@@ -113,14 +113,14 @@ main {
 
 ### Actions
 
-アクションを定義し、`@action` で呼び出すことができる。Pre-defined な action を組み合わせて定義することになる。
+アクションを定義し、`@action` で呼び出すことができる。Pre-defined なアクションを組み合わせて定義することになる。
 
-Global で定義した action は、すべてのレイヤーで使用できる。
+Global で定義したアクションは、すべてのレイヤーで使用できる。
 
 また、アクションはインラインでも書ける。短いものならわざわざ定義する必要はない。
 
-下記サンプルでは、`C-0` を押すとレイヤーに関係なく default レイヤーに切り替わる。
-`C-1` を押すと、abc にいるときは xyz に、xyz にいるときは abc に切り替わる。
+下記サンプルでは、`C-0` を押すとレイヤーに関係なく `default` レイヤーに切り替わる。
+`C-1` を押すと、`abc` にいるときは `xyz` に、`xyz` にいるときは `abc` に切り替わる。
 
 ```
 src { 0 1 2 }
@@ -149,7 +149,7 @@ xyz {
 
 #### layer-switch / layer-toggle
 
-Layer の切り替えは、`layer-switch` で行う。`layer-toggle` は、押している間だけ切り替える。
+レイヤーの切り替えは、`layer-switch` で行う。`layer-toggle` は、押している間だけ切り替える。
 
 #### Multi
 
@@ -165,7 +165,7 @@ global {
 }
 ```
 
-layer-toggle と passthrough(`_`) を組み合わせて、キーを押している間だけ特定のレイヤーに切り替えたりできる
+`layer-toggle` と passthrough(`_`) を組み合わせて、キーを押している間だけ特定のレイヤーに切り替えたりできる
 
 ```
 default: abc
@@ -186,9 +186,9 @@ xyz {
 
 #### Multi-tap / Tap-dance
 
-連続入力に対してアクションを割り当てる。Multi-tap は連続入力でアクションを呼び出す。Tap-dance は1つづつアクションを呼び出す。
+連続入力に対してアクションを割り当てる。Multi-tap は連続入力でアクションを呼び出す。Tap-dance は1つずつアクションを呼び出す。
 
-次のサンプルの場合、`a a a` と短く入力すると 3 が出力され、`1 2 3` と入力すると `x y z` が出力される。
+次のサンプルの場合、`a a a` と短く入力すると `3` が出力され、`1 2 3` と入力すると `x y z` が出力される。
 
 ```
 layer {
