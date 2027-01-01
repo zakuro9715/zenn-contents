@@ -106,3 +106,39 @@ main {
   }
 }
 ```
+
+### Actions
+
+アクションを定義し、`@action` で呼び出すことができる。Pre-defined な action を組み合わせて定義することになる。
+
+Global で定義した action は、すべてのレイヤーで使用できる。
+
+また、アクションはインラインでも書ける。短いものならわざわざ定義する必要はない。
+
+下記サンプルでは、`C-0` を押すとレイヤーに関係なく default レイヤーに切り替わる。
+`C-1` を押すと、abc にいるときは xyz に、xyz にいるときは abc に切り替わる。
+
+```
+src { 0 1 2 }
+global {
+  actions {
+    reset: layer-switch default
+  }
+  remaps {
+    C-0: @reset
+  }
+}
+default {}
+abc {
+  def { a b c }
+  remaps {
+    C-1: layer-switch abc
+  }
+}
+xyz {
+  def { x y z }
+  remaps {
+    C-1: layer-switch xyz
+  }
+}
+```
