@@ -6,6 +6,7 @@ title: 機能豊富で直感的なキーボードリマッパー DvorakZ
 
 機能豊富で直感的なキーボードリマッパー DvorakZ を作った。
 
+https://github.com/zakuro9715/DvorakZ
 
 ### アピールポイント
 
