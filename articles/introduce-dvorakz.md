@@ -46,7 +46,7 @@ DvorakJ というソフトウェアを長年使用していたが、公開が停
 
 ### 検討した選択肢
 
-https://zenn.dev/link/comments/ba420688798b3f
+https://zenn.dev/zakuro9715/scraps/0df9c017207f47
 
 [Kanata](https://github.com/jtroo/kanata) と [KMonad](https://github.com/kmonad/kmonad) を検討したが、どちらもうまく動作しなかった。
 
