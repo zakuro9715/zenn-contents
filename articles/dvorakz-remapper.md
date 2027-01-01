@@ -22,9 +22,9 @@ https://github.com/zakuro9715/DvorakZ
     - TOML と独自形式（`.dvk`）
 - シミュレーター
     - GUI / TUI / Web でシミュレーターを提供
+    - [Web シミュレーター](https://zakuro9715.github.io/DvorakZ/simulator.html)
 
-[![Simulator](https://i.gyazo.com/bfd1272e90c4c80cbf753218a82beb54.png)](https://gyazo.com/bfd1272e90c4c80cbf753218a82beb54)
-*GUI シミュレーター*
+[![Simulator](https://i.gyazo.com/bfd1272e90c4c80cbf753218a82beb54.png)](https://zakuro9715.github.io/DvorakZ/simulator.html)
 
 ### 動作環境
 
