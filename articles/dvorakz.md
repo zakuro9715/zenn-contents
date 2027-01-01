@@ -43,3 +43,9 @@ https://zenn.dev/link/comments/ba420688798b3f
 [kanata](https://github.com/jtroo/kanata) と [KMonad](https://github.com/kmonad/kmonad) を検討したが、どちらもうまく動作しなかった。
 
 また、昨日は豊富であるものの、設定ファイルがわかりづらい。設計思想はわかるが、もっと直感的に書きたい。
+
+## 機能
+
+代表的な機能を紹介。詳細な説明は [ドキュメント](https://github.com/zakuro9715/DvorakZ/blob/main/docs/config.md)を参照。
+
+`dvk` 形式で記述するが、同じ設定は toml でも記述できる。
