@@ -21,6 +21,9 @@ https://github.com/zakuro9715/DvorakZ
 - シミュレーター
     - GUI / TUI / Web でシミュレーターを提供
 
+[![Simulator](https://i.gyazo.com/bfd1272e90c4c80cbf753218a82beb54.png)](https://gyazo.com/bfd1272e90c4c80cbf753218a82beb54)
+*GUI シミュレーター*
+
 ### 動作環境
 
 - 現在のところ Windows のみ
