@@ -146,3 +146,36 @@ xyz {
 #### layer-switch / layer-toggle
 
 Layer の切り替えは、`layer-switch` で行う。`layer-toggle` は、押している間だけ切り替える。
+
+#### Multi
+
+Multi は複数のアクションを順番に実行する。dvk においては単純に順番に書くだけでよい。
+
+```
+global {
+  actions {
+    ab: a b
+    cd: c d
+    abcd: @ab @cd
+  }
+}
+```
+
+layer-toggle と passthrough(`_`) を組み合わせて、キーを押している間だけ特定のレイヤーに切り替えたりできる
+
+```
+default: abc
+src { 0 1 2 }
+abc {
+  def { a b c }
+  remaps {
+    ctrl: @xyz-while-held
+  }
+  actions {
+    xyz-while-held: (layer-toggle layer2, _)
+  }
+}
+xyz {
+  def { x y z }
+}
+```
