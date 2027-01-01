@@ -49,3 +49,14 @@ https://zenn.dev/link/comments/ba420688798b3f
 代表的な機能を紹介。詳細な説明は [ドキュメント](https://github.com/zakuro9715/DvorakZ/blob/main/docs/config.md)を参照。
 
 `dvk` 形式で記述するが、同じ設定は toml でも記述できる。
+
+### 省略
+
+前提として、すべての設定は省略可能。必要なものだけ設定すればよい。
+
+### Global and Layer
+
+リマップ設定は二段階に分かれており、Global でレイヤー非依存の設定を、 Layer ではそのレイヤーの設定を行う。
+
+この2つは同じ設定ができる。Globalでの処理を行った後、レイヤーが処理される。
+
